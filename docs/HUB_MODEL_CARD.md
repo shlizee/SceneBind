@@ -17,7 +17,7 @@ embeddings and object slots. [Paper](https://arxiv.org/abs/2607.15265) ·
 [Project](https://scenebind.github.io/) ·
 [Code](https://github.com/shlizee/SceneBind) ·
 [Dataset](https://huggingface.co/datasets/uwneuroai/SceneBind-data) ·
-[ZeroGPU demo](https://huggingface.co/spaces/lasiafei/SceneBind-Demo)
+[Hugging Face Demo](https://huggingface.co/spaces/lasiafei/SceneBind-Demo)
 
 | Directory | Slots | Use |
 | --- | ---: | --- |

@@ -191,7 +191,7 @@ layout of the [SAVVY-Bench dataset](https://huggingface.co/datasets/uwneuroai/SA
 [Project](https://scenebind.github.io/) ·
 [Code](https://github.com/shlizee/SceneBind) ·
 [Model](https://huggingface.co/uwneuroai/SceneBind) ·
-[ZeroGPU demo](https://huggingface.co/spaces/lasiafei/SceneBind-Demo)
+[Hugging Face Demo](https://huggingface.co/spaces/lasiafei/SceneBind-Demo)
 
 ## Load the annotations
 

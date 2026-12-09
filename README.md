@@ -1,11 +1,36 @@
-# SceneBind
+<h1 align="center">SceneBind: Binding What and Where Across Vision, Audio, and Language</h1>
 
-SceneBind encodes a scene as a global embedding and a set of object slots with
-semantic embeddings, confidence scores, and spatial distributions. This
-implementation supports Binaural audio, images, text, cross-modal retrieval,
-object grounding, and generated-content scoring.
+<p align="center">
+  <a href="https://neurips.cc/virtual/2026/loc/atlanta/poster/153396"><img src="https://img.shields.io/badge/NeurIPS%202026-Spotlight-7D3CFF?style=flat-square" alt="NeurIPS 2026 Spotlight"></a>
+</p>
 
-[Paper](https://arxiv.org/abs/2607.15265) · [Project](https://scenebind.github.io/) ·
+<p align="center">
+  <a href="https://arxiv.org/abs/2607.15265"><img src="https://img.shields.io/badge/Paper-arXiv%3A2607.15265-B31B1B?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="Paper on arXiv"></a>
+  <a href="https://scenebind.github.io/"><img src="https://img.shields.io/badge/Project%20Page-3A6EA5?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project page"></a>
+  <a href="https://huggingface.co/datasets/uwneuroai/SceneBind-data"><img src="https://img.shields.io/badge/Dataset-FFD21E?style=flat-square&amp;logo=huggingface" alt="Hugging Face dataset"></a>
+  <a href="https://huggingface.co/uwneuroai/SceneBind"><img src="https://img.shields.io/badge/Model%20Weights-FFD21E?style=flat-square&amp;logo=huggingface" alt="Hugging Face model weights"></a>
+  <a href="https://huggingface.co/spaces/lasiafei/SceneBind-Demo"><img src="https://img.shields.io/badge/Hugging%20Face-Demo-FFD21E?style=flat-square&amp;logo=huggingface" alt="Hugging Face Demo"></a>
+</p>
+
+<h4 align="center">
+  <a href="https://www.mingfeichen.com/">Mingfei Chen</a><sup>1</sup>,
+  <a href="https://zijuncui.com/">Zijun Cui</a><sup>1,2</sup>,
+  <a href="https://ruokezhang.github.io/en/">Ruoke Zhang</a><sup>1</sup>,
+  <a href="https://sites.google.com/view/hyeonggonryu">Hyeonggon Ryu</a><sup>3</sup>,
+  <a href="https://faculty.washington.edu/shlizee/NW/team.html">Eli Shlizerman</a><sup>1</sup>
+  <br>
+  <sup>1</sup>University of Washington ·
+  <sup>2</sup>University of Texas at Dallas ·
+  <sup>3</sup>Hankuk University of Foreign Studies
+</h4>
+
+## Overview
+
+This is the official repository for **SceneBind: Binding What and Where Across Vision, Audio, and Language**.
+SceneBind represents realistic scenes as semantic-spatial entities, jointly
+modeling what is present and where it is across vision, binaural audio, and
+language.
+
 [Technical guide](docs/TECHNICAL.md) · [Data guide](data/README.md) ·
 [Dependency provenance](docs/DEPENDENCIES.md) · [Gradio demo](demo/README.md) · [Hugging Face release](docs/HF_RELEASE.md)
 
@@ -16,7 +41,7 @@ object grounding, and generated-content scoring.
 | [GitHub code](https://github.com/shlizee/SceneBind) | Python API, inference and evaluation code |
 | [Hugging Face model](https://huggingface.co/uwneuroai/SceneBind) | Four SceneBind checkpoints, configs and manifests. [Snapshot](https://huggingface.co/uwneuroai/SceneBind/tree/01f6645ebff25d10d16123e4992ed4e4fb637b14) |
 | [Hugging Face dataset](https://huggingface.co/datasets/uwneuroai/SceneBind-data) | Annotations, source tables and frozen evaluation pools. [Snapshot](https://huggingface.co/datasets/uwneuroai/SceneBind-data/tree/e039eb8b08a1129e0fdeb0598444f5a7ae2f6b52) |
-| [Hugging Face ZeroGPU demo](https://huggingface.co/spaces/lasiafei/SceneBind-Demo) | Gradio grounding, retrieval and video scoring |
+| [Hugging Face Demo](https://huggingface.co/spaces/lasiafei/SceneBind-Demo) | Gradio grounding, retrieval and video scoring |
 
 If a Hub artifact requires authentication, run `hf auth login` with an
 account that has access.
