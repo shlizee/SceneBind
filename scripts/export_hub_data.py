@@ -188,6 +188,7 @@ training inputs used by SceneBind. The package is organized for browsing
 annotations and resolving original source IDs, following the metadata-first
 layout of the [SAVVY-Bench dataset](https://huggingface.co/datasets/uwneuroai/SAVVY-Bench).
 
+[Project](https://scenebind.github.io/) ·
 [Code](https://github.com/shlizee/SceneBind) ·
 [Model](https://huggingface.co/uwneuroai/SceneBind) ·
 [ZeroGPU demo](https://huggingface.co/spaces/lasiafei/SceneBind-Demo)
@@ -279,12 +280,12 @@ Follow the respective provider terms when obtaining and processing source media.
 ## Citation
 
 ```bibtex
-@misc{chen2026scenebind,
+@inproceedings{chen2026scenebind,
   title = {SceneBind: Binding What and Where Across Vision, Audio and Language},
   author = {Chen, Mingfei and Cui, Zijun and Zhang, Ruoke and Ryu, Hyeonggon and Shlizerman, Eli},
-  year = {2026},
-  eprint = {2607.15265},
-  archivePrefix = {arXiv}
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+  year={2026},
+  url={https://openreview.net/forum?id=LfcBS0p58e}
 }
 ```
 """
