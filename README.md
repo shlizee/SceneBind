@@ -7,8 +7,8 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2607.15265"><img src="https://img.shields.io/badge/Paper-arXiv%3A2607.15265-B31B1B?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="Paper on arXiv"></a>
   <a href="https://scenebind.github.io/"><img src="https://img.shields.io/badge/Project%20Page-3A6EA5?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project page"></a>
-  <a href="https://huggingface.co/datasets/uwneuroai/SceneBind-data"><img src="https://img.shields.io/badge/Dataset-FFD21E?style=flat-square&amp;logo=huggingface" alt="Hugging Face dataset"></a>
-  <a href="https://huggingface.co/uwneuroai/SceneBind"><img src="https://img.shields.io/badge/Model%20Weights-FFD21E?style=flat-square&amp;logo=huggingface" alt="Hugging Face model weights"></a>
+  <a href="https://huggingface.co/datasets/uwneuroai/SceneBind-data"><img src="https://img.shields.io/badge/Dataset-475569?style=flat-square" alt="Hugging Face dataset"></a>
+  <a href="https://huggingface.co/uwneuroai/SceneBind"><img src="https://img.shields.io/badge/Model%20Weights-475569?style=flat-square" alt="Hugging Face model weights"></a>
   <a href="https://huggingface.co/spaces/lasiafei/SceneBind-Demo"><img src="https://img.shields.io/badge/Hugging%20Face-Demo-FFD21E?style=flat-square&amp;logo=huggingface" alt="Hugging Face Demo"></a>
 </p>
 
