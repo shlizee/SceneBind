@@ -1,0 +1,55 @@
+[
+  {
+    "name": "Stovetop · Paper Fig. 5",
+    "tasks": [
+      "localize_av"
+    ],
+    "image": "egoav-paper-fig5.jpg",
+    "audio": "egoav-paper-fig5.wav",
+    "preview_audio": "egoav-paper-fig5-window.wav",
+    "start": 1.46,
+    "source": "Damen et al. · EPIC-KITCHENS-100",
+    "source_url": "https://epic-kitchens.github.io/2023#download",
+    "sample_id": "P03_104-00:00:34.12-00:00:39.40-1705-1970__0000001828",
+    "source_timestamp": 36.58,
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Extracted JPEG frame and stereo WAV excerpts."
+  },
+  {
+    "name": "Stirring a pan · 21:59",
+    "tasks": [
+      "localize_av"
+    ],
+    "image": "egoav-stirring-pan.jpg",
+    "audio": "egoav-stirring-pan.wav",
+    "preview_audio": "egoav-stirring-pan-window.wav",
+    "start": 2.715,
+    "source": "Damen et al. · EPIC-KITCHENS-100",
+    "sample_id": "P33_105-00:21:55.41-00:22:02.80-65770-66140__0000065956",
+    "source_video": "P33_105",
+    "source_timestamp": 1319.125,
+    "source_url": "https://epic-kitchens.github.io/2023#download",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Extracted JPEG frame and stereo WAV excerpts."
+  },
+  {
+    "name": "Washing a lid · 03:31",
+    "tasks": [
+      "localize_av"
+    ],
+    "image": "egoav-washing-lid.jpg",
+    "audio": "egoav-washing-lid.wav",
+    "preview_audio": "egoav-washing-lid-window.wav",
+    "start": 4.495,
+    "source": "Damen et al. · EPIC-KITCHENS-100",
+    "sample_id": "P34_104-00:03:26.11-00:03:36.68-10305-10834__0000010580",
+    "source_video": "P34_104",
+    "source_timestamp": 211.605,
+    "source_url": "https://epic-kitchens.github.io/2023#download",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Extracted JPEG frame and stereo WAV excerpts."
+  }
+]

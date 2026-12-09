@@ -1,0 +1,16 @@
+# Python dependencies for the reference GPU benchmark.
+# Install PyTorch and torchaudio from the CUDA 12.8 index first.
+torch==2.11.0+cu128
+torchaudio==2.11.0+cu128
+numpy==2.4.4
+scipy==1.17.1
+soundfile==0.14.0
+tqdm==4.67.3
+open-clip-torch==3.3.0
+timm==1.0.26
+transformers==5.9.0
+Pillow==12.2.0
+nnAudio==0.3.4
+einops==0.8.2
+opencv-python-headless==4.14.0.94
+huggingface-hub==1.17.0

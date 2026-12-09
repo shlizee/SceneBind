@@ -1,0 +1,87 @@
+{
+  "binaural/test.jsonl": {
+    "rows": 1066,
+    "bytes": 1143160,
+    "sha256": "80654bc29306f3f1d0a8501cc5a285c2806f4a67a783e2fe9fdaf8c992cd2bb9"
+  },
+  "binaural/train.jsonl": {
+    "rows": 38430,
+    "bytes": 66882575,
+    "sha256": "4ef549771fbeefd3b2980843e2de56ca6ef606e54bd7bcdf2a95c2eb7a8c4313"
+  },
+  "binaural/val.jsonl": {
+    "rows": 1048,
+    "bytes": 1758137,
+    "sha256": "724e3d32750e3f7ba4894fe279d2667cd0931d955c44bbfadd50df22f6fc6479"
+  },
+  "evaluation/sphere360_hard_pools.jsonl": {
+    "rows": 103,
+    "bytes": 165422,
+    "sha256": "1f14c51516ebf0dbfef2d8d970c624e29a06f76dd23e2602d736a4fd86b4df88"
+  },
+  "reconstruction/binaural_test_frame_indices.jsonl": {
+    "rows": 1066,
+    "bytes": 169806,
+    "sha256": "08bec9eef28b8a236e1fcb163ee2e4321756a5ec58e77ff5657c47bb98fcc3f9"
+  },
+  "reconstruction/binaural_train_frame_indices.jsonl": {
+    "rows": 38430,
+    "bytes": 6169657,
+    "sha256": "d4786b57f79fc6a18843d0e56504dd97c9a6eacc27d0db6becb74d8bc1ba8b7f"
+  },
+  "reconstruction/binaural_val_frame_indices.jsonl": {
+    "rows": 1048,
+    "bytes": 165571,
+    "sha256": "9aa2fcee7fccfa55448fe68c8c7510f723797cb1a25a34518e6deeabee5be880"
+  },
+  "reconstruction/sphere360_test_view_targets.jsonl": {
+    "rows": 4277,
+    "bytes": 1159575,
+    "sha256": "b4758d21a9b23dd5aeefc918da366f9de9a315997083e78531e6bf2e8c0fe5a8"
+  },
+  "sources/binaural_test.csv": {
+    "rows": 1066,
+    "bytes": 151276,
+    "sha256": "0bd13e61fea7378de0460be98082d82792c5e84a2caaec7375f5893bbb7ccf9d"
+  },
+  "sources/binaural_train.csv": {
+    "rows": 38430,
+    "bytes": 5511961,
+    "sha256": "e38544cd5f82e751efe70ae36f64210723232f66b982973009af28d9378d0376"
+  },
+  "sources/binaural_val.csv": {
+    "rows": 1048,
+    "bytes": 147440,
+    "sha256": "863e46e61de98b36ac4c2ae4e4a883b21c0fa7daad3d0ef742e2b8c247504358"
+  },
+  "sources/sphere360_test.csv": {
+    "rows": 4277,
+    "bytes": 871322,
+    "sha256": "a3896893d26edf72eda11f244df2b21945fb4201d93a457430c3c76862d58b7b"
+  },
+  "sources/sphere360_train.csv": {
+    "rows": 142572,
+    "bytes": 28328499,
+    "sha256": "782c81988b64995579d6361bc162e430921450dff9c87b8d5418415fddf544e7"
+  },
+  "sources/sphere360_val.csv": {
+    "rows": 8943,
+    "bytes": 1743692,
+    "sha256": "55256ebab117f4323074aa4010d8989fa680549ff0df0450b6e366f0b12ff5ec"
+  },
+  "sphere360/test.jsonl": {
+    "rows": 97,
+    "bytes": 1552696,
+    "sha256": "b24eaaf46b73de10ba4814da919185bd02288209fef74c2adce8004f8f2e3529"
+  },
+  "sphere360/train.jsonl": {
+    "rows": 6316,
+    "bytes": 58515359,
+    "sha256": "528d7ee60010acccd6afd977bf958e1d7c9dc7be47f6353ab22e0c256180ed43"
+  },
+  "sphere360/val.jsonl": {
+    "rows": 409,
+    "bytes": 3638409,
+    "sha256": "9c0656850b88188a97b3634ab3dfdcc3d1b716ce5378c01fe89793910bbbd3ba"
+  }
+}

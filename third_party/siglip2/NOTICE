@@ -1,0 +1,4 @@
+SigLIP2 So400m/16 (256 pixels)
+Original checkpoint and model by Google Research (Big Vision).
+OpenCLIP conversion distributed as timm/ViT-SO400M-16-SigLIP2-256.
+See README.md for attribution, citations, and the original model card.

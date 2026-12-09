@@ -1,0 +1,12 @@
+{
+  "binaural_media": "local/binaural",
+  "binaural_metadata": "local/binaural/annotations",
+  "binaural_features": "local/binaural/features",
+  "binaural_filters": "local/binaural/filters",
+  "m2d_source": "local/m2d",
+  "m2d_weights": "local/m2d_clap_vit_base-80x1001p16x16p16kpBpTI-2025/checkpoint-30.pth",
+  "alignment_weights": "local/alignment/best_alignment.pt",
+  "audiocaps": "local/AudioCaps",
+  "coco": "local/MSCOCO/data",
+  "output_dir": "runs/paper"
+}
